@@ -5,27 +5,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PaginaPatitasFelices</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <header>
 
+<nav class="navbar">
+    <div class="logo">
+        <img src="/img/PatitasFelicesIsotipo.png" alt="Isotipo Patitas Felices">
         <h1>Patitas Felices</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a>
-                <li><a href="#carrusel">Carrusel</a>
-                <li><a href="#labor">Labor</a></li>
-                <li><a href=".nosotros">Nosotros</a></li>
-                <li><a href="#adopta">Adopta</a></li>
-                <li><a href="#testimonios">Testimonios</a></li>
-            </ul>
-        </nav>
-    </header>
+    </div>
+
+    <input type="checkbox" name="" id="menu-check">
+    <label for="menu-check" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#carrusel">Carrusel</a></li>
+        <li><a href="#labor">Labor</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#adopta">Adopta</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+    </ul>
+</nav>
+
+
+<body>
     <main>
         <section id="inicio">
             <div>
-                <img id="img-inicio" src="/img/LogoCompleto.png" alt="Logo Patitas Felices">
+                <img id="img-inicio" src="/img/PatitasFelicesIsologo.png" alt="Isologo Patitas Felices">
             </div>
             <div id="presentacion">
                 <h1> Patitas Felices</h1>
@@ -48,8 +60,70 @@
                 <a href="#testimonios"><button id="btn-testimonios">Testimonios</button></a>
             </div>
         </section>
-        <section class="nosotros">
-        
+
+        <section id="carrusel">
+
+            <div class="carrusel-general">
+
+                <div class="carrusel-div">
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/perrito-carrusel.jpg" alt="perrito-carrusel">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Animales</h3>
+                        <p class="carrusel-texto">Cada rescate comienza con un par de ojos buscando esperanza. Nuestra labor es transformar ese miedo inicial en la alegría de un nuevo comienzo</p>
+                    </article>
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/gato-carrusel.png" alt="gato-carrusel">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Animales</h3>
+                        <p class="carrusel-texto">No solo salvamos vidas, restauramos almas. Rehabilitamos a cada animal con paciencia y respeto para asegurar que su próxima parada sea un hogar definitivo.</p>
+                    </article>
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/Actividades-carrusel.png" alt="Actividades-carrusel1">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Actividades</h3>
+                        <p class="carrusel-texto">El juego y el ejercicio son medicina. Nuestras jornadas de esparcimiento son claves para que los animales recuperen la confianza y su instinto natural.</p>
+                    </article>
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/actividades-carrusel2.png" alt="Actividades-carrusel2">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Actividades</h3>
+                        <p class="carrusel-texto">Realizamos dinámicas de socialización donde perros y gatos aprenden a convivir, preparándolos paso a paso para integrarse con éxito a su futura familia.</p>
+                    </article>
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/volutario1.png" alt="voluntario1">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Voluntariado</h3>
+                        <p class="carrusel-texto">Ser voluntario es prestar tus manos para sanar y tu voz para proteger. Tú eres el puente que une a un animal necesitado con su oportunidad de ser feliz.</p>
+                    </article>
+
+                    <article class="carrusel-item">
+                        <div class="carrusel-imagen">
+                            <img src="/img/voluntario2.png" alt="voluntario2">
+                        </div>
+                        <h3 class="carrusel-subtitulo">Voluntariado</h3>
+                        <p class="carrusel-texto">No necesitas ser experto, solo tener voluntad. Únete a nuestro equipo y descubre cómo cambiar la vida de un animal termina transformando la tuya.</p>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section id="nosotros">
+            <div id="titulo-nosotros">
+                <h2>NOSOTROS:</h2>
+            </div>
             <div class="nosotros-contenedor">
                 
                 <article class="nosotros-item">
@@ -79,37 +153,47 @@
             </div>
         
         </section>
-        <section id="#testimonios">
+        <section id="testimonios">
             <article id="usuarios">
                 <div class="comentarios">
-                    <h2>Rogelio Hernan B - Hace 1 meses</h2>
-                    <p>Excelente labor. Adopté a mi mejor amigo aquí y el proceso fue muy transparente y lleno de amor. ¡Sigan así!</p>
                     <img src="img/Rogelio.jpg" alt="imagen Rogelio">
+                    <h2>Rogelio Hernan B - Hace 1 mes</h2>
+                    <p>Excelente labor. Adopté a mi mejor amigo aquí y el proceso fue muy transparente y lleno de amor. ¡Sigan así!</p>
                 </div>
                 <div class="comentarios">
+                    <img src="img/Adriana.jpg" alt="imagen Rogelio">
                     <h2>Adriana Sal  - Hace 2 meses</h2>
                     <p>La mejor fundación para adoptar. Te asesoran en todo momento para que la llegada de tu nueva mascota sea perfecta.</p>
-                    <img src="img/Adriana.jpg" alt="imagen Rogelio">
                 </div>
                 <div class="comentarios">
+                    <img src="img/tilin insano.jpg" alt="imagen Vegetta777">
                     <h2>Fan de Vegetta777 - Hace 2 meses</h2>
                     <p> Buena pagina bro, respeta, le doy un seis sobre siete, la proxima vez recuerda: porque nos comemos las gallinas y no los perros si vivimos con ambos, deja así bro ya que mi Dios Vegetta777 es el mejor yutuber y el me recomendó esta pagina, buenisima, volvere a jugar free fire bro, si puedes dame diamantes.</p>
-                    <img src="img/tilin insano.jpg" alt="imagen Vegetta777">
                 </div>
                 <div class="comentarios">
+                    <img src="img/MamaCoco.jpg" alt="imagen MamaCoco 3.0 Anti F1">
+                    <h2>MamaCoco 3.0 Anti F1 - Hace 3 meses</h2>
+                    <p> Aquí adopté a mi C Hunter y al C Nero, ahora todos los días les doy bendición y avena levanta muertos, gracias PatitasFelices por ponerme esos F1 de hijos. 🕊️🙏🍀 </p>
+                </div>
+                <div class="comentarios">
+                    <img src="img/Carlitos.jpg" alt="imagen Carlitos">
                     <h2>Carlitos el más capito - Hace 3 meses</h2>
                     <p> Se nota el compromiso y el cariño que le ponen a cada rescate. Una fundación que realmente transforma vidas.</p>
-                    <img src="img/Carlitos.jpg" alt="imagen Carlitos">
                 </div>
                 <div class="comentarios">
+                    <img src="img/Shakira.jpg" alt="imagen Shakira">
                     <h2>Isabel MebaraK - Hace 4 meses</h2>
                     <p> Le-ro-lo-le-lo-le, digo digo xd, Es increíble ver cómo transforman la mirada de los perritos que rescatan. Un equipo humano con un corazón gigante.</p>
-                    <img src="img/Shakira.jpg" alt="imagen Serj">
                 </div>
                 <div class="comentarios">
-                    <h2>Serj Tankian - Hace 4 meses</h2>
-                    <p> Gracias por todo lo que hacen por los que no tienen voz. Son un ejemplo de empatía y dedicación total.</p>
                     <img src="img/el señor de chop suey!.png" alt="imagen Serj">
+                    <h2>Serj Tankian - Hace 4 meses</h2>
+                    <p> Why'd you leave the keys upon the table? Gracias por todo lo que hacen por los que no tienen voz. Son un ejemplo de empatía y dedicación total.</p>
+                </div>
+                <div class="comentarios">
+                    <img src="img/Filho.jpg" alt="imagen Hambre Deidad">
+                    <h2>XxL3b4nta3mbra36xX - Hace 5 meses</h2>
+                    <p> Paginas serias, como me gustan. Aquí encontré a mi coneja Estrellita, hasta el día de hoy le doy gracias a PatitasFelices por hacerme conocer a mi mejor amiga.</p>
                 </div>
             </article>
         </section>
