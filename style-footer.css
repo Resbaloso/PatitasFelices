@@ -1,0 +1,61 @@
+:root {
+    --color-primario: #176380;
+    --color-secundario: #6BB3AA;
+    --color-acento: #F08B44;
+    --color-fondo: #FAF7ED;
+  }
+
+.footer-principal {
+    background-color: var(--color-primario); 
+    color: var(--color-fondo);              
+    padding: 40px 20px;
+    margin-top: 50px;                       
+    border-top: 5px solid var(--color-acento); 
+}
+
+.footer-contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;  
+    justify-content: space-between; 
+    align-items: center;      
+    gap: 20px;                 
+}
+
+
+.footer-nombre {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-acento);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.footer-copyright p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+
+.footer-email {
+    color: var(--color-fondo);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.footer-email:hover {
+    color: var(--color-secundario);
+    border-bottom: 1px solid var(--color-secundario);
+}
+
+
+@media (max-width: 768px) {
+    .footer-contenedor {
+        flex-direction: column; 
+        text-align:center;     
+    }
+}
