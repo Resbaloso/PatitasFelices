@@ -1,0 +1,124 @@
+:root {
+  --color-primario: #176380;
+  --color-secundario: #6BB3AA;
+  --color-acento: #F08B44;
+  --color-fondo: #FAF7ED;
+}
+
+/* =========================================
+   1. LA VENTANA DEL CARRUSEL
+========================================= */
+.carrusel-principal {
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.carrusel-general {
+    width: 100%;
+    max-width: 1200px; /* Ancho máximo para que no se estire de más en monitores grandes */
+    margin: 0 auto;
+    overflow: hidden; /* MAGIA: Oculta el Grupo 2 mientras vemos el Grupo 1 */
+    border-radius: 20px; 
+}
+
+/* =========================================
+   2. LA PISTA QUE SE MUEVE
+========================================= */
+.carrusel-div {
+    display: flex;
+    width: 200%; /* 200% porque necesitamos 2 "pantallas" completas (3 imágenes cada una) */
+    /* Animación de 6s en total: 3s para el Grupo 1 y 3s para el Grupo 2 */
+    animation: deslizarCarrusel 6s infinite;
+}
+
+/* Opcional: Pausa la animación si el usuario pone el cursor encima para leer */
+.carrusel-general:hover .carrusel-div {
+    animation-play-state: paused;
+}
+
+/* =========================================
+   3. LOS ARTÍCULOS (Modificación leve)
+========================================= */
+.carrusel-item {
+    width: calc(100% / 6); 
+    padding: 0 10px; /* Reducimos un poco el padding lateral para ganar ancho */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* Asegura que el texto no empuje la tarjeta fuera de la vista vertical */
+    justify-content: flex-start; 
+}
+
+/* =========================================
+   4. MARCOS DE LAS IMÁGENES (Cambios Importantes)
+========================================= */
+.carrusel-imagen {
+    width: 100%;
+    /* 1. Subimos la altura. Como tus fotos son muy verticales (1536x2752), 
+       necesitamos un marco más alto para que se vean grandes. Pruébalo con 450px o 500px */
+    height: 450px; 
+    border-radius: 15px;
+    overflow: hidden;
+    /* Mantenemos tu estética */
+    border: 3px solid var(--color-oscuro); 
+    background-color: #fff; /* El fondo blanco disimulará si queda aire a los lados */
+    margin-bottom: 15px;
+    
+    /* Centrado extra por seguridad */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carrusel-imagen img {
+    /* 2. LA SOLUCIÓN MÁGICA: object-fit contain */
+    /* La imagen se encoge hasta que su altura o su ancho tocan el borde del marco,
+       mostrándose SIEMPRE completa y sin deformarse. */
+    object-fit: contain; 
+    
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* =========================================
+   5. TEXTOS Y TIPOGRAFÍA
+========================================= */
+.carrusel-subtitulo {
+    color: var(--color-naranja);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.carrusel-texto {
+    color: var(--color-oscuro);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* =========================================
+   6. LA ANIMACIÓN KEYFRAMES
+========================================= */
+@keyframes deslizarCarrusel {
+    /* ESTADO 1: Nos quedamos quietos mostrando las primeras 3 imágenes */
+    0%, 40% {
+        transform: translateX(0);
+    }
+    
+    /* El navegador usa el tiempo entre 40% y 50% para hacer el viaje visual */
+    
+    /* ESTADO 2: Nos movemos a la izquierda exactamente la mitad de la pista (-50%) 
+       para mostrar las otras 3 imágenes */
+    50%, 90% {
+        transform: translateX(-50%);
+    }
+    
+    /* Regresamos al inicio rápidamente al completar el 100% del tiempo */
+    100% {
+        transform: translateX(0);
+    }
+}
