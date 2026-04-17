@@ -1,0 +1,152 @@
+.animales-relacionados {
+    padding: 50px 20px;
+    background-color: #FAF7ED;
+    border-top: 4px solid #6BB3AA;
+    margin-top: 40px;
+}
+
+.relacionados-contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.relacionados-titulo {
+    font-size: 32px;
+    color: #176380;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.relacionados-general {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.relacionados-track {
+    display: flex;
+    width: 200%;
+    animation: carruselRelacionados 8s infinite;
+}
+
+.relacionados-general:hover .relacionados-track {
+    animation-play-state: paused;
+}
+
+.relacionados-item {
+    width: 12.5%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.relacionados-enlace {
+    display: block;
+    text-decoration: none;
+}
+
+.relacionados-marco {
+    background-color: #ffffff;
+    border: 3px solid #176380;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 450px;
+    box-shadow: 0 6px 12px rgba(23, 99, 128, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.relacionados-enlace:hover .relacionados-marco {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(240, 139, 68, 0.3);
+    border-color: #F08B44;
+}
+
+.relacionados-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.relacionados-enlace:hover .relacionados-img {
+    transform: scale(1.05);
+}
+
+
+@keyframes carruselRelacionados {
+
+    0%,
+    40% {
+        transform: translateX(0);
+    }
+
+    50%,
+    90% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 850px) {
+    .relacionados-item {
+        padding: 0 10px;
+    }
+
+    .relacionados-marco {
+        height: 380px;
+    }
+}
+
+@media (max-width: 600px) {
+    .relacionados-track {
+        width: 400%;
+        animation: carruselMovil 12s infinite;
+    }
+
+    .relacionados-item {
+        width: 12.5%;
+    }
+
+    .relacionados-titulo {
+        font-size: 24px;
+    }
+
+    .relacionados-marco {
+        height: 350px;
+    }
+
+    @keyframes carruselMovil {
+
+        0%,
+        20% {
+            transform: translateX(0);
+        }
+
+        25%,
+        45% {
+            transform: translateX(-25%);
+        }
+
+        50%,
+        70% {
+            transform: translateX(-50%);
+        }
+
+        75%,
+        95% {
+            transform: translateX(-75%);
+        }
+
+        100% {
+            transform: translateX(0);
+        }
+    }
+}
