@@ -269,7 +269,7 @@ body h3{
 
   .carrusel-subtitulo {
       color: var(--color-naranja);
-      font-size: 1.5rem;
+      font-size: 75%;
       margin-bottom: 10px;
       text-transform: uppercase;
       letter-spacing: 1px;
@@ -467,7 +467,7 @@ body h3{
   
   .catalogo-titulo{
     text-align: center;
-    font-size: 500%;
+    font-size: 200%;
     justify-content: center;
     margin: 5%;
     color: var(--color-texto-principal);
@@ -632,8 +632,8 @@ body h3{
       margin: 25%;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      padding: 10%;
-      margin: 5% 2%;
+      padding: 15%;
+      margin: 5% 1%;
     }
     .mascota-item img{
       max-width: 45%; 
