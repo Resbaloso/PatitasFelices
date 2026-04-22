@@ -148,6 +148,7 @@ body h3{
     transition: 0.9s;
     transform: scale(1.0%);
     transform: rotate(0deg);
+    list-style: none;
   }
   
   #labor article:hover{
@@ -538,6 +539,82 @@ body h3{
       color: rgb(255, 255, 255);
       }
 
+
+  /* Tercera página: :D*/
+
+  #titulo-voluntariados{
+    text-align: center;
+    font-size:xx-large;
+    justify-content: center;
+    margin: 0%;
+    background-color: var(--color-texto-principal);
+  }
+  #titulo-voluntariados h2{
+    color: var(--color-titulos);
+  }
+    #contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5%;
+    gap: 5%;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-fondo);
+    border-radius: 5%;
+  }
+
+  #coso-raro h2{
+    text-align: center;
+    font-size: 300%;
+    justify-content: center;
+  }
+  #coso-raro p{
+    text-align: center;
+    font-size: 250%;
+    justify-content: center;
+    margin: 5%;
+    margin-bottom: 10%;
+  }
+  
+  #contenido article {
+    align-items: center;
+    padding: 0%;
+    margin-left: 10%;
+    margin-right: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border-style: solid;
+    border-color: var(--color-borde-tarjetas);
+    border-width: 5px;
+    border-radius:10%;
+    background-color: var(--color-fondo-secundario);
+    padding:0.5%;
+    transition: 0.9s;
+    transform: scale(1.0%);
+    transform: rotate(0deg);
+  }
+
+  #contenido article:hover{
+    transition: 0.9s;
+    transform: scale(1.05);
+    transform: rotate(5deg);
+  }
+
+  #contenido img{
+    width: 50%;
+    height: 50%;
+  }
+  #banner-voluntariado{
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+    background-color: var(--color-fondo-secundario);
+  }
+  #banner-voluntariado h2{
+    text-size-adjust: 200%;
+  }
   @media (max-width: 768px) {
     .menu-icon {
       display: flex;
@@ -652,5 +729,28 @@ body h3{
       flex-direction: column;
       text-align: center;
       gap: 20px;
+    }
+  
+      #contenido {
+      padding: 10% 5%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    #contenido article {
+      margin: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    #contenido h2 {
+      font-size: 35%;
+    }
+    #coso-raro h2{
+      font-size: 100%;
+    }
+    #coso-raro p{
+      font-size: 75%;
     }
   }

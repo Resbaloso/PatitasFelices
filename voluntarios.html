@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaginaPatitasFelices</title>
+    <link rel="stylesheet" href="style-formulario.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<nav class="navbar">
+    <div class="logo">
+            <img src="/img/PatitasFelicesIsotipo.png" alt="Isotipo Patitas Felices">
+            <h1>Patitas Felices</h1>
+    </div>
+
+    <input type="checkbox" name="" id="menu-check">
+    <label for="menu-check" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <ul class="nav-links">
+        <li><a href="#contenido">Información</a></li>
+        <li><a href="#formato-de-inscripcion">Formulario de inscripción</a></li>
+        <li><a href="index.html">Volver</a></li>
+    </ul>
+</nav>
+
+
+<body>
+    <main>
+        <section id="inicio-voluntariado">
+            <article id="titulo-voluntariados">
+                <h2> Unete como voluntariado: </h2>
+            </article>
+        </section>
+        <section id="banner-voluntariado">
+                <div id="coso-raro">
+                    <h2>
+                        Beneficios de ser voluntario:
+                    </h2>
+                    <p>
+                        Ser voluntariado nos motiva a seguir haciendo esta labor tan linda en comunidad
+                    </p>
+                </div>
+        <section id="contenido">
+            <article id="tarjetas">
+                <div>
+                    <h2>
+                        Los beneficios de ser voluntario con Patitas felices son los siguientes:
+                    </h2>
+                    <p>1. Accesos exclusivos al interior de las instalaciones.</p>
+                    <p>2. Atención rapida en todos nuestros servicios.</p>
+                    <p>3. Servicio de cafeteria dentro del establecimiento gratis.</p>
+                </div>
+                <div>
+                    <img src="https://thumbs.dreamstime.com/b/mujer-dando-de-comer-un-perro-con-comida-seca-joven-alimentando-su-blanco-lindo-una-en-la-mesa-casa-215261082.jpg" alt="imagen voluntariados">
+                </div>
+            </article>
+            <article>
+                <div>
+                    <h2>
+                        Las responsabilidades de ser voluntario con Patitas felices son las siguientes:
+                    </h2>
+                    <p> 1. Respeto mutuo ante las personas que entren a las instalaciones.</p>
+                    <p>2. Atención rapida hacia las personas que entren a las instalaciones.</p>
+                    <p>3. ¡Hacerlo si te gusta!</p>
+                </div>
+                <div>
+                    <img src="https://www.shutterstock.com/image-photo/dog-shelter-animal-volunteer-takes-600nw-2467677723.jpg" alt="imagen voluntariados acariciando mascotas">
+                </div>
+            </article>
+        </section>
+        <section id="formato-de-inscripcion">
+                <main class="pagina-contacto">
+        <header class="formulario-header">
+            <a href="index.html">
+                <img src="img/LogoPatitasFelices.png" alt="Logo Patitas Felices" class="formulario-logo">
+            </a>
+            <h1>Contáctanos</h1>
+            <p>Tu mensaje puede cambiar una vida. Escríbenos y nos pondremos en contacto contigo pronto.</p>
+        </header>
+
+        <section class="formulario-container">
+            <form action="#" method="POST" class="contacto-form">
+                
+                <div class="formulario general">
+                    <div class="formulario-grupo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="formulario-grupo">
+                        <label for="apellidos">Apellidos</label>
+                        <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" required>
+                    </div>
+                </div>
+
+                <div class="formulario-grupo">
+                    <label for="ciudad">Ciudad</label>
+                    <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Bucaramanga" required>
+                </div>
+
+                <div class="formulario-grupo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="formulario-grupo">
+                    <label for="consulta">Disponibilidad horaria</label>
+                    <select id="consulta" name="consulta" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="Fines">Fines de semana</option>
+                        <option value="Entre">Entre semana</option>
+                        <option value="Ambos">Ambos</option>
+                    </select>
+                </div>
+                <div class="formulario-grupo">
+                    <label for="consulta">Área de interés</label>
+                        <label for="ca"><input type="checkbox" name="" id="ca">Cuidado animal</label>
+                        <label for="l"><input type="checkbox" name="" id="l">Logística</label>
+                        <label for="c"><input type="checkbox" name="" id="c">Campañas</label>   
+                </div>
+                <button type="submit" class="btn-enviar">¡Quiero ser voluntario!</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="footer-contenedor">
+    
+            <div class="footer-marca">
+                <span class="footer-nombre">Patitas Felices</span>
+            </div>
+    
+            <div class="footer-copyright">
+                <p>&copy; 2023 Copyright (todos los derechos reservados)</p>
+            </div>
+    
+            <div class="footer-contacto">
+                <a href="mailto:Patitas.felices@gmail.com" class="footer-email">
+                    Patitas.felices@gmail.com
+                </a>
+            </div>
+    
+        </div>
+    </footer>
