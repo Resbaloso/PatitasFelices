@@ -1,0 +1,230 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FAF7ED; 
+    color: #176380;            
+}
+
+.perfil-header {
+    position: relative;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    margin-bottom: 40px;
+    border-top: 8px solid #176380;    
+    border-bottom: 4px solid #6BB3AA; 
+    box-shadow: 0 10px 20px rgba(23, 99, 128, 0.08); 
+    z-index: 1; 
+}
+
+.perfil-header::before {
+    content: "";
+    position: absolute;
+    top: 50%; 
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: #F08B44; 
+    z-index: -1; 
+    opacity: 0.6; 
+}
+
+.perfil-header a {
+    display: inline-block;
+    background-color: #ffffff; 
+    padding: 0 40px; 
+}
+
+.perfil-logo {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.perfil-logo:hover {
+    transform: scale(1.02); 
+}
+
+
+body {
+    background-color: #FAF7ED; 
+    color: #176380;            
+}
+
+#titulo-raro{
+    text-align: center;
+    font-size:xx-large;
+    justify-content: center;
+    margin: 0%;
+    background-color: var(--color-texto-principal);
+  }
+
+  #testimonios {
+    padding-top: 5%;
+    padding-bottom: 30%;
+    padding-right:  1.5%;
+    padding-left:  1.5%;
+    display: flex;
+    justify-content: center;
+  }
+  #usuarios {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5%;
+    width: 100%;
+  }
+
+  .comentarios {
+    background-color: var(--color-fondo-tarjetas);
+    border-width: 5px;
+    border-style: solid;
+    border-color: var(--color-borde-tarjetas);
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    transition: 0.3s;
+  }
+
+  .comentarios:hover {
+    transform: scale(1.01);
+    border-color: var(--color-texto-terceario);
+  }
+
+  .comentarios img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 5%;
+    border: 4px solid var(--color-borde-botones);
+  }
+
+  .comentarios h2 {
+    font-size: 100%;
+    margin-bottom: 10px;
+    margin-top: 0;
+  }
+
+  .comentarios p {
+    font-family: var(--fuente-parrafos);
+    color: var(--color-texto-principal);
+    margin: 0;
+    padding: 5%;
+  }
+
+  /*css del grid*/
+
+  .grid-mascotas span {
+    padding: 15px;
+    background-color:var(--color-fondo-botones);
+    color: var(--color-texto-secundario);
+    font-family: var(--fuente-botones);
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+  a{
+    text-decoration: none;
+  }
+  .grid-mascotas span:hover{
+    background-color: var(--color-texto-secundario);
+    color: var(--color-fondo);
+    transform: scale(1.1);
+    transition: 0.3s;
+    scroll-behavior: smooth;
+  }
+
+  .grid-mascotas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5%;
+    border-style: solid;
+    border-color: var(--color-borde-tarjetas);
+    border-width: 5px;
+    border-radius:5%;
+    background-color: var(--color-fondo-tarjetas);
+    padding:7%;
+    margin: 5%;
+    justify-content: center;
+
+  }
+  
+  .catalogo-titulo{
+    text-align: center;
+    font-size: 200%;
+    justify-content: center;
+    margin: 5%;
+    color: var(--color-texto-principal);
+  }
+
+  .grid-mascotas article{
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mascota-item img{max-width: 100%; 
+    height: auto;
+    border-radius: 12.5%; 
+    margin-top: 10%;
+    margin-bottom: 10%;
+    margin-left: 0%;
+    margin-right: 0%;
+  }
+
+  /*b side*/
+
+  .grid-imagen {
+    background-color: #ffffff;
+    border: 3px solid #176380;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 450px;
+    box-shadow: 0 6px 12px rgba(23, 99, 128, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.relacionados-enlace:hover .grid-imagen {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(240, 139, 68, 0.3);
+    border-color: #F08B44;
+}
+
+.relacionados-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.relacionados-img:hover{
+    transform: scale(1.15);
+}
+
+@media (max-width: 600px) {
+    .perfil-header a {
+        padding: 0 15px; 
+    }
+    
+    .perfil-logo {
+        width: 250px;
+    }
+}
